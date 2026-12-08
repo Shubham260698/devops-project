@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Welcome to Cloud Computing
+=======
+Welcome to AWS DevOps training
+>>>>>>> development
